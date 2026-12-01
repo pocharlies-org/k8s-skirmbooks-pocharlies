@@ -83,7 +83,7 @@ spec:
           emptyDir: {}
       containers:
         - name: apply-migrations
-          image: harbor.lan.e-dani.com/homelab/skirmbooks-migrations@sha256:d3dd9e4142718755ee91f615aee6a546e1ef6c2aeb16cfb84bb51d1262ae6bb1  # skirm771-divisa-20261130
+          image: harbor.lan.e-dani.com/homelab/skirmbooks-migrations@sha256:70b2aa56b4081d639588647f23db7ca03ae312d7a5ac838e61761d0764f55aa6  # skirm787-contra-20261201
           imagePullPolicy: IfNotPresent
           # command explícito aunque la imagen fije ENTRYPOINT (D12): el Job no
           # depende de cómo el Dockerfile declare la entrada.

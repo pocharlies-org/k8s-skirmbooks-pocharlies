@@ -46,7 +46,7 @@ spec:
           effect: NoSchedule
       containers:
         - name: skirmbooks-ui
-          image: harbor.lan.e-dani.com/homelab/skirmbooks-ui@sha256:cf2ab67f75ec17e4eba91d389600fc77067c02fee0e70a3c3481f7681b30e392  # skirm771-divisa-20261130
+          image: harbor.lan.e-dani.com/homelab/skirmbooks-ui@sha256:c10c67fb94387318d45a28f946c153af8e084e9151d609ce42b851b8f86bcf40  # skirm787-contra-20261201
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
