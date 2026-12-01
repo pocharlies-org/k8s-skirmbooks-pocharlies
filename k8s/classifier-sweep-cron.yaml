@@ -175,7 +175,7 @@ spec:
             effect: NoSchedule
           containers:
           - name: sweep
-            image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm771-divisa-20261130@sha256:3214fe2618a0f06d5864b993255e475080b94d23475ecb4492283c291a8036f3
+            image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm787-contra-20261201@sha256:cd0404ba760ab26368262dd3e472b5cb057d6fe848e4a349c1317fbfeec928de
             command: ["python", "/scripts/sweep.py"]
             resources:
               requests: { cpu: "25m", memory: "96Mi" }
