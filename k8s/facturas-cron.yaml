@@ -136,7 +136,7 @@ spec:
             # ni la exclusión journal_lines en PENDING_GASTOS_SQL, por lo que los gastos ya
             # asentados (gasto sin factura) nunca se auto-resolvían y seguían en el digest diario.
             # Imagen ya en prod (skirmbooks-accounting-derived).
-            image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm787-contra-20261201@sha256:cd0404ba760ab26368262dd3e472b5cb057d6fe848e4a349c1317fbfeec928de
+            image: harbor.e-dani.com/homelab/skirmbooks-backend:infra1733-20261212@sha256:44b85eb13ec870fda7daa113b07c2dd3c76efb8debcefb65f86680aa0cc681c5
             command: ["python", "/scripts/run-per-tenant.py", "synapse_adapter_banking.facturas_daily"]
             env:
             - name: FACTURAS_TENANTS_EXCLUDE   # moreno tiene su propio CronJob abajo
@@ -207,7 +207,7 @@ spec:
             effect: NoSchedule
           containers:
           - name: facturas-weekly
-            image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm787-contra-20261201@sha256:cd0404ba760ab26368262dd3e472b5cb057d6fe848e4a349c1317fbfeec928de
+            image: harbor.e-dani.com/homelab/skirmbooks-backend:infra1733-20261212@sha256:44b85eb13ec870fda7daa113b07c2dd3c76efb8debcefb65f86680aa0cc681c5
             command: ["python", "/scripts/run-per-tenant.py", "synapse_adapter_banking.facturas_weekly"]
             env:
             - name: FACTURAS_TENANTS_EXCLUDE   # same reason as daily
@@ -280,7 +280,7 @@ spec:
             effect: NoSchedule
           containers:
           - name: facturas-daily
-            image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm787-contra-20261201@sha256:cd0404ba760ab26368262dd3e472b5cb057d6fe848e4a349c1317fbfeec928de
+            image: harbor.e-dani.com/homelab/skirmbooks-backend:infra1733-20261212@sha256:44b85eb13ec870fda7daa113b07c2dd3c76efb8debcefb65f86680aa0cc681c5
             command: ["python", "-m", "synapse_adapter_banking.facturas_daily"]
             env:
             - name: FACTURAS_TENANT

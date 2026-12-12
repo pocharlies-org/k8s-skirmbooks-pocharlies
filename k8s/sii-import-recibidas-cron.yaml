@@ -192,7 +192,7 @@ spec:
           # disparo del 26-09-2026 murió sin publicar. Va a los ks5-cp-*.
           containers:
           - name: publish
-            image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm787-contra-20261201@sha256:cd0404ba760ab26368262dd3e472b5cb057d6fe848e4a349c1317fbfeec928de
+            image: harbor.e-dani.com/homelab/skirmbooks-backend:infra1733-20261212@sha256:44b85eb13ec870fda7daa113b07c2dd3c76efb8debcefb65f86680aa0cc681c5
             command: ["python", "/scripts/publish.py"]
             resources:
               requests: { cpu: "25m", memory: "96Mi" }

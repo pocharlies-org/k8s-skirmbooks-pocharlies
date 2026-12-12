@@ -70,7 +70,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: banking
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm787-contra-20261201@sha256:cd0404ba760ab26368262dd3e472b5cb057d6fe848e4a349c1317fbfeec928de
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:infra1733-20261212@sha256:44b85eb13ec870fda7daa113b07c2dd3c76efb8debcefb65f86680aa0cc681c5
         args:
         - synapse_adapter_banking
         env:
@@ -179,7 +179,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: fiscal-validator
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm787-contra-20261201@sha256:cd0404ba760ab26368262dd3e472b5cb057d6fe848e4a349c1317fbfeec928de
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:infra1733-20261212@sha256:44b85eb13ec870fda7daa113b07c2dd3c76efb8debcefb65f86680aa0cc681c5
         args:
         - synapse_adapter_fiscal_validator
         env:
