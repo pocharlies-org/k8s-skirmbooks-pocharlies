@@ -120,7 +120,7 @@ spec:
             effect: NoSchedule
           containers:
           - name: paypal-sync
-            image: harbor.e-dani.com/homelab/skirmbooks-backend:infra1733-20261212@sha256:44b85eb13ec870fda7daa113b07c2dd3c76efb8debcefb65f86680aa0cc681c5
+            image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
             command: ["python", "/scripts/paypal-sync.py"]
             resources:
               requests: { cpu: "25m", memory: "96Mi" }
