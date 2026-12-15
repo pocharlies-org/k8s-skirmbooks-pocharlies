@@ -116,8 +116,8 @@ data:
       url: amqp://synapse_adapter_gestoria_invoicing@synapse-rmq.databases.svc.cluster.local:5672/%2Fsynapse
     litellm:
       base_url: http://litellm.litellm.svc.cluster.local:4000/v1
-      text_model: qwen38-flash-next
-      vision_model: qwen38-flash-next
+      text_model: local-flash
+      vision_model: local-flash
       timeout_s: 120
       max_images_per_pdf: 8
     storage:

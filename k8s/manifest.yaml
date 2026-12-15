@@ -221,8 +221,10 @@ spec:
             # key propia de la UI (`skirmbooks-ui`, solo admite este alias) a prioridad -10 en el
             # residente. Esto NO necesita modelo multimodal: la llamada manda el texto ya extraido
             # del PDF (ocr.server.ts) y pide JSON con esquema estricto.
+            # INFRA-1798 (15-12-2026): se pide por el alias abstracto `local-flash`, que LiteLLM
+            # reescribe a ese residente; la key lo admite porque permite su destino.
             - name: LITELLM_OCR_MODEL
-              value: qwen38-flash-next
+              value: local-flash
           envFrom:
             - secretRef:
                 name: skirmbooks-ui-secrets
