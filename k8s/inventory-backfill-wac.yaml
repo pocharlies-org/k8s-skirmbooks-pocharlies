@@ -26,7 +26,7 @@
 #         imagePullSecrets: [{ name: harbor-pull }]
 #         containers:
 #         - name: backfill
-#           image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2 imagen que reporting-inventory>
+#           image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8 imagen que reporting-inventory>
 #           command: ["python"]
 #           args: ["/scripts/backfill.py"]
 #           env:

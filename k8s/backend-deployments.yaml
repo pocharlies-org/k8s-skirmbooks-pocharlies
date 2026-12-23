@@ -55,7 +55,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: accounting
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_accounting
         env:
@@ -157,7 +157,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: accounting
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_accounting
         env:
@@ -259,7 +259,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: accounting
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_accounting
         env:
@@ -361,7 +361,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: accounting
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_accounting
         env:
@@ -465,7 +465,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: banking
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_banking
         env:
@@ -571,7 +571,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: banking
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_banking
         env:
@@ -677,7 +677,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: banking
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_banking
         env:
@@ -783,7 +783,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: fiscal-validator
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_fiscal_validator
         env:
@@ -900,7 +900,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: fiscal-validator
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_fiscal_validator
         env:
@@ -1011,7 +1011,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: identity
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_identity
         env:
@@ -1113,7 +1113,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: identity
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_identity
         env:
@@ -1222,7 +1222,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: identity
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_identity
         env:
@@ -1326,7 +1326,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: invoicing
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_invoicing
         env:
@@ -1478,7 +1478,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: invoicing
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_invoicing
         env:
@@ -1633,7 +1633,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: invoicing
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_invoicing
         env:
@@ -1772,7 +1772,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: invoicing
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_invoicing
         env:
@@ -1911,7 +1911,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: invoicing
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_invoicing
         env:
@@ -2048,7 +2048,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: notifications
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_notifications
         env:
@@ -2164,7 +2164,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: notifications
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_notifications
         env:
@@ -2288,7 +2288,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: payroll
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_payroll
         env:
@@ -2390,7 +2390,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: payroll
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_payroll
         env:
@@ -2492,7 +2492,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: payroll
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_payroll
         env:
@@ -2594,7 +2594,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: reporting
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_reporting
         env:
@@ -2696,7 +2696,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: reporting
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_reporting
         env:
@@ -2798,7 +2798,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: reporting
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_reporting
         env:
@@ -2913,7 +2913,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: shopify-sii-bridge
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_shopify_sii_bridge
         env:
@@ -3015,7 +3015,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: shopify-sii-bridge
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_shopify_sii_bridge
         env:
@@ -3117,7 +3117,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: sii-inbound
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_sii_inbound
         env:
@@ -3219,7 +3219,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: sii-inbound
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_sii_inbound
         env:
@@ -3321,7 +3321,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: sii-inbound
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_sii_inbound
         env:
@@ -3438,14 +3438,14 @@ spec:
       - name: harbor-pull
       containers:
       - name: tax
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_tax
         env:
         - name: SYNAPSE_ADAPTER_GESTORIA_TAX_CONFIG
           value: /etc/synapse/adapter-gestoria-tax.yaml
         - name: SYNAPSE_COMMAND_ACTIONS
-          value: modelo.recompute,modelo.approve,modelo.submit
+          value: modelo.recompute,modelo.fichero,modelo.approve,modelo.submit
         ports:
         - name: metrics
           containerPort: 9525
@@ -3548,7 +3548,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: tax
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_tax
         env:
@@ -3650,7 +3650,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: tax
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_tax
         env:
@@ -3752,7 +3752,7 @@ spec:
       - name: harbor-pull
       containers:
       - name: tax
-        image: harbor.e-dani.com/homelab/skirmbooks-backend:dlqttl-20261212@sha256:acbd73c34f65c4e279bb16564c6865c749f5b9fb4367bf3a69d6472a51fe01a2
+        image: harbor.e-dani.com/homelab/skirmbooks-backend:skirm915-369-20261223@sha256:5c840ebe0133877feede54a05e0d1edca7d4bfd83837e784f222cc4883c1cba8
         args:
         - synapse_adapter_tax
         env:
