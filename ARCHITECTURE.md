@@ -9,7 +9,7 @@
 | cliente | repositorio / ruta | versión desplegada | cómo se despliega |
 |---|---|---|---|
 | `skirmbooks-ui` (host `skirmbooks.e-dani.com`) | `k8s/` | `skirm427-gasto-doble-20261109` (`@sha256:c231e59a…`; migraciones PreSync con el mismo release, D12) | ArgoCD app `skirmbooks` |
-| Backend y workers (banca, facturas, clasificador, deh/dehu, ledger-layers) | `backend-deployments.yaml`, `banking-*`, `classifier-*`… | **un único tag** `skirmbooks-backend:skirm427-gasto-doble-20261109` (`@sha256:b4747b6c…`) en sus 63 usos; `aeat-browser` es imagen propia (`skirmbooks-aeat-browser:v0.1.3`; el CronJob `skirmbooks-dehu-fetch` sigue en `v0.1.2`, que no declara colas) | ídem |
+| Backend y workers (banca, facturas, clasificador, deh/dehu, ledger-layers) | `backend-deployments.yaml`, `banking-*`, `classifier-*`… | **un único tag** `skirmbooks-backend:skirm427-gasto-doble-20261109` (`@sha256:b4747b6c…`) en sus 63 usos; `aeat-browser` es imagen propia (`skirmbooks-aeat-browser:v0.1.4`; el CronJob `skirmbooks-dehu-fetch` sigue en `v0.1.2`, que no declara colas) | ídem |
 | CronJobs (accounting-sweep, banking-daily-sync, klarna, paypal, cobros/facturas digest, deh-poll…) | `k8s/*-cron.yaml` | mismas imágenes | ídem |
 
 Clientes del producto: web (UI) y el MCP/tools de Skirmbooks vía `/skirmshop-plugins` del AgentGateway (`skirmbooks_reconcile_*`).
