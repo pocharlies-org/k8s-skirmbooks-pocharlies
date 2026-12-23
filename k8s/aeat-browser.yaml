@@ -24,16 +24,15 @@
 # =============================================================================
 # SAFETY GATES (READ BEFORE DEPLOY)
 # -----------------------------------------------------------------------------
-# 1. present_369 is DISABLED TWO WAYS (defense in depth):
-#      (a) env SYNAPSE_COMMAND_ACTIONS = "validate_369" ONLY. present_369 is NOT
-#          listed, so the adapter does not even BIND/consume the present command
-#          off RabbitMQ — a present_369 command silently has no consumer.
-#      (b) config `present_enabled: false` — even if the action were bound, the
-#          handler refuses to submit.
+# 1. present_369 is DISABLED by config `present_enabled: false`: the handler
+#    refuses to submit. That is the gate. env SYNAPSE_COMMAND_ACTIONS =
+#    "validate_369" only keeps the adapter from having a present_369 queue: the
+#    action comes from the message's `plugin` field, so a present_369 published to
+#    the validate queue still reaches the handler (SC-8346, security).
 #    Enabling real presentation (adding present_369 + present_enabled: true)
 #    REQUIRES a security audit (F4): irreversible external write to AEAT with a
 #    real cert, prompt-injection surface (a hostile page could try to drive the
-#    browser), and no undo. Do NOT flip either gate without F4 sign-off.
+#    browser), and no undo. Do NOT change either without F4 sign-off.
 #
 # 2. PREREQUISITES that MUST exist BEFORE this is applied (provision separately;
 #    this manifest does NOT create them):
@@ -85,9 +84,8 @@ data:
     cert_pkcs12_path: /etc/synapse/aeat/sii.p12
     cert_passphrase_path: /etc/synapse/aeat/passphrase
     # SAFETY GATE (config side): real presentation of Modelo 369 is disabled.
-    # This is the second of two independent gates; the first is
-    # SYNAPSE_COMMAND_ACTIONS excluding present_369 (see the Deployment env).
-    # Flipping to true requires the F4 security audit.
+    # This is the gate that closes it (see SAFETY GATES 1 above). Flipping to
+    # true requires the F4 security audit.
     present_enabled: false
     tenants:
     - skirmshop
@@ -148,19 +146,17 @@ spec:
       - name: harbor-pull
       containers:
       - name: aeat-browser
-        # Pinned by digest. v0.1.2 (2026-07-07): + idempotency_strategy=external (DB-less) + fix clasificador
-        # (sentinel de exito AEAT '00000/No existen errores'). noble/Python-3.12
-        # Playwright base. Rebuild + re-pin on changes.
-        image: harbor.lan.e-dani.com/homelab/skirmbooks-aeat-browser:v0.1.2@sha256:36a82d8a14187cb14fb15fbe3b8aae7b4138206969a6d6f5a3e9d7f162c753a9
+        # Pinned by digest. v0.1.3 (SC-8346): DLQ a 72 h, como la politica sf-dlq-cap.
+        # Se construye en skirmbooks-gestoria-src: release.yml, build_aeat_browser.
+        image: harbor.lan.e-dani.com/homelab/skirmbooks-aeat-browser:v0.1.3@sha256:1a3a14785c0a13184cbbd639927785362e59ec895fef6313eabab8f567b70307
         # ENTRYPOINT is ["python","-m"]; args selects the adapter module.
         args:
         - synapse_adapter_aeat_browser
         env:
         - name: SYNAPSE_ADAPTER_GESTORIA_AEAT_BROWSER_CONFIG
           value: /etc/synapse/adapter-gestoria-aeat-browser.yaml
-        # SAFETY GATE (env side): ONLY validate_369 is consumed. present_369 is
-        # intentionally absent -> the present command has NO consumer and cannot
-        # execute. Do NOT add present_369 without the F4 security audit.
+        # Only the validate_369 queue is consumed; present_369 has none. Not a gate
+        # by itself (see SAFETY GATES 1). Do NOT add present_369 without the F4 audit.
         - name: SYNAPSE_COMMAND_ACTIONS
           value: validate_369
         ports:
