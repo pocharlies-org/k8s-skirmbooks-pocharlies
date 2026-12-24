@@ -100,6 +100,10 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-wave: "-4"
 spec:
+  # INFRA-1982: el store entrega el superusuario de postgres-shared. Solo lo
+  # puede nombrar su consumidor; sin esto, cualquier namespace lo leía.
+  conditions:
+    - namespaces: [skirmshop]
   provider:
     kubernetes:
       remoteNamespace: databases
