@@ -61,5 +61,6 @@ Sin tests propios. `kustomize build k8s` por el CI estándar. Los tests del cód
 - 2026-10-17 (SKIRM-184) · un único tag de `skirmbooks-backend`: hasta entonces convivían cinco y los workers derivaban. Un bump nuevo sigue tocando los 61 usos a la vez (§5).
 - SSO propio con cookie host-only `_skirmbooks_sso` (independiente de `_edani_sso`); los roles salen de `X-Auth-Request-Groups`.
 - Comentario del propio repo: un digest-only de `facturas_digest` NO es `facturas_daily`; no cambiar el entrypoint por error.
+- 2026-12-28 (SKIRM-986) · LiteLLM se pide por `local-flash`, nunca por el modelo concreto (OCR de la UI, invoicing y fiscal-validator). Keys `skirmbooks` y `skirmbooks-ui` selladas sin nube. El alias debe estar en `_ON_PREM_MODELS` del fiscal-validator (`skirmbooks-gestoria-src`).
 
 Última verificación contra el código: 2026-10-01 · d7a5bf3 (origin/main)

@@ -747,7 +747,7 @@ spec:
   template:
     metadata:
       annotations:
-        skirmbooks.e-dani.com/litellm: skirmbooks-key-qwen38-flash-next  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
+        skirmbooks.e-dani.com/litellm: skirmbooks-key-local-flash  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
       labels:
         app: skirmbooks-fiscal-validator-validation
         app.kubernetes.io/name: skirmbooks-fiscal-validator-validation
@@ -853,7 +853,7 @@ spec:
   template:
     metadata:
       annotations:
-        skirmbooks.e-dani.com/litellm: skirmbooks-key-qwen38-flash-next  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
+        skirmbooks.e-dani.com/litellm: skirmbooks-key-local-flash  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
       labels:
         app: skirmbooks-fiscal-validator-analysis
         app.kubernetes.io/name: skirmbooks-fiscal-validator-analysis
@@ -1290,7 +1290,7 @@ spec:
   template:
     metadata:
       annotations:
-        skirmbooks.e-dani.com/litellm: skirmbooks-key-qwen38-flash-next  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
+        skirmbooks.e-dani.com/litellm: skirmbooks-key-local-flash  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
       labels:
         app: skirmbooks-invoicing-fast
         app.kubernetes.io/name: skirmbooks-invoicing-fast
@@ -1442,7 +1442,7 @@ spec:
   template:
     metadata:
       annotations:
-        skirmbooks.e-dani.com/litellm: skirmbooks-key-qwen38-flash-next  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
+        skirmbooks.e-dani.com/litellm: skirmbooks-key-local-flash  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
       labels:
         app: skirmbooks-invoicing-ocr
         app.kubernetes.io/name: skirmbooks-invoicing-ocr
@@ -1597,7 +1597,7 @@ spec:
   template:
     metadata:
       annotations:
-        skirmbooks.e-dani.com/litellm: skirmbooks-key-qwen38-flash-next  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
+        skirmbooks.e-dani.com/litellm: skirmbooks-key-local-flash  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
       labels:
         app: skirmbooks-invoicing-classify
         app.kubernetes.io/name: skirmbooks-invoicing-classify
@@ -1736,7 +1736,7 @@ spec:
   template:
     metadata:
       annotations:
-        skirmbooks.e-dani.com/litellm: skirmbooks-key-qwen38-flash-next  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
+        skirmbooks.e-dani.com/litellm: skirmbooks-key-local-flash  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
       labels:
         app: skirmbooks-invoicing-posting
         app.kubernetes.io/name: skirmbooks-invoicing-posting
@@ -1875,7 +1875,7 @@ spec:
   template:
     metadata:
       annotations:
-        skirmbooks.e-dani.com/litellm: skirmbooks-key-qwen38-flash-next  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
+        skirmbooks.e-dani.com/litellm: skirmbooks-key-local-flash  # SKIRM-400: key propia y residente; cambiarlo rueda los pods
       labels:
         app: skirmbooks-invoicing-issued
         app.kubernetes.io/name: skirmbooks-invoicing-issued
