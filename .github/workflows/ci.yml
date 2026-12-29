@@ -17,10 +17,10 @@ permissions:
 
 jobs:
   standard:
-    uses: pocharlies-org/k8s-gitops-pocharlies/.github/workflows/reusable-ci.yml@a60a75d87470d163a9700f55cdf44b9d94873a25
+    uses: pocharlies-org/k8s-gitops-pocharlies/.github/workflows/reusable-ci.yml@ac96743b1e29b361c6d07d01d9ba0910d6cc1905
     with:
       runner: arc-k8s
       run_node: false
       run_docker_build: false
-      kustomize_paths: ""
+      kustomize_paths: k8s
     secrets: inherit
