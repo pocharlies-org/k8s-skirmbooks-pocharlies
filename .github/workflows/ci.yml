@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   standard:
-    uses: pocharlies-org/k8s-gitops-pocharlies/.github/workflows/reusable-ci.yml@ac96743b1e29b361c6d07d01d9ba0910d6cc1905
+    uses: pocharlies-org/k8s-gitops-pocharlies/.github/workflows/reusable-ci.yml@8c4e02ec52537fa9b1fd0a1f619e7dc7af44e0bd
     with:
       runner: arc-k8s
       run_node: false
